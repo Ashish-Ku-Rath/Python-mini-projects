@@ -1,2 +1,2 @@
 # Python-mini-projects
-start learning python language 
+Rock Paper Scissor game built while learning python Fundamentals.
